@@ -5311,6 +5311,7 @@
             this.memoryRegions.push(h)
           } else
             RegExp(/^SYMBOL TABLE:/).test(t) &&
+                this.objdumpReader &&
                 (this.objdumpReader.callback =
                      this.readObjdumpSymbolLine.bind(this, e));
           return !0
